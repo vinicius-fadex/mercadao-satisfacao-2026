@@ -1,0 +1,1 @@
+# mercadao-satisfacao-2026
